@@ -119,6 +119,23 @@ layout: default
         margin: 0 5px;
     }
 
+    /* Vision highlight - 黄色下划线高亮，带hover效果 */
+    .vision-hl {
+        font-weight: 700;
+        color: #000;
+        border-bottom: 2px solid #000;
+        transition: all 0.2s ease;
+        background: linear-gradient(to top, #feca57 30%, transparent 30%);
+        padding: 0 2px;
+    }
+
+    .vision-hl:hover {
+        background-color: var(--accent-cyan);
+        color: #000;
+        box-shadow: 2px 2px 0 #000;
+        background-image: none;
+    }
+
     /* Links */
     a {
         color: #000;
@@ -457,8 +474,12 @@ $(function(){
       My research interests include Multimodal Large Language Models (MLLM), Large Language Models (LLM), and Agents for Remote Sensing.
       I am dedicated to exploring how to build more general intelligent systems that solve complex real-world problems through multimodal perception and reasoning.
 </div>
-<div style="text-align: justify;clear: both;">
 
+<div class="highlight-box" style="flex-direction: column; align-items: flex-start;">
+  <div style="font-weight: bold; font-size: 18px; margin-bottom: 10px;">Research Vision</div>
+  <div style="text-align: justify;">
+    My research focuses on applying <span class="vision-hl">LLM</span> and <span class="vision-hl">MLLM</span> to <span class="vision-hl">remote sensing</span>, aiming to build intelligent systems that autonomously understand and reason about Earth observation data. By combining <span class="vision-hl">multimodal perception</span> with <span class="vision-hl">language reasoning</span>, I aim to enable machines to understand remote sensing scenes like human experts — not just "seeing" images, but truly "understanding" the <span class="vision-hl">geographic semantics</span>, <span class="vision-hl">spatiotemporal changes</span>, and <span class="vision-hl">causal relationships</span>. My long-term goal is to advance remote sensing intelligence from <span class="vision-hl">"passive analysis"</span> to <span class="vision-hl">"active reasoning"</span>.
+  </div>
 </div>
 
 <div id="News" class='xtitle' >News</div>
