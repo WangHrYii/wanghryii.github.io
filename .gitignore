@@ -11,3 +11,8 @@ package.json
 tn/
 favicon.ico
 .jekyll-cache
+
+# Claude
+CLAUDE.md
+.claude-summary.md
+.tasks/
