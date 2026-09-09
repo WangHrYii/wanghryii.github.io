@@ -484,6 +484,7 @@ $(function(){
 
 <div id="News" class='xtitle' >News</div>
 <ul class="news" style="line-height: 2em; overflow-y:auto; height: 200px">
+<li> My first-author paper <a href="#simcraft">SimCRAFT</a> is accepted by <b>EMNLP 2026 Main Conference</b>. <div style="float: right;">2026.09 </div> </li>
 <li> <a href="https://www.sciencedirect.com/science/article/pii/S1618866726000737">Gains and gaps of large-scale canopy height products</a> is accepted by <b>Urban Forestry & Urban Greening</b>. <div style="float: right;">2026.01 </div> </li>
 <li> <a href="https://arxiv.org/abs/2512.15231">CangLing-KnowFlow</a> is available on <b>arXiv</b>. <div style="float: right;">2025.12 </div> </li>
 </ul>
@@ -517,7 +518,7 @@ $(function(){
   {% for post in site.posts %}
 
     {% if post.highlight %}
-    <article class="post">
+    <article class="post" id="{{ post.slug }}">
 
       <div class= "teaser-container">
         <img class="teaser-left"  src="{{post.teaser}}">
